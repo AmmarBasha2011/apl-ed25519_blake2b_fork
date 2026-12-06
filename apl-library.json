@@ -1,0 +1,20 @@
+{
+  "name": "ed25519_blake2b_fork",
+  "package": "ed25519-blake2b-fork",
+  "version": "1.0.0",
+  "title": "مكتبة ed25519_blake2b_fork — مكتبة ed25519_blake2b للغة APL للغة APL",
+  "description": "مكتبة ed25519_blake2b للغة APL. كلمات عربية للغة APL تلف حزمة ed25519_blake2b.",
+  "entry": "ed25519_blake2b_fork_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ed25519-blake2b-fork"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ed25519_blake2b_fork"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ed25519_blake2b_fork"
+}
