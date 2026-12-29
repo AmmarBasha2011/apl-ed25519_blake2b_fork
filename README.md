@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة ed25519_blake2b_fork للغة APL
 
 مكتبة ed25519_blake2b للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ed25519_blake2b`.
